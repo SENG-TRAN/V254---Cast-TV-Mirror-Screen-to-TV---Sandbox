@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "237994725643",
+    "project_id": "v423-cast-to-tv5",
+    "storage_bucket": "v423-cast-to-tv5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:237994725643:android:e774e5180ff82298eb120e",
+        "android_client_info": {
+          "package_name": "com.example.v427_flashlight_sanbox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDftHDKyyMmHwCoFVKZHhfXGWG01_Gc_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
